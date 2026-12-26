@@ -1,0 +1,273 @@
+[gd_scene format=3 uid="uid://caypu6lkiedkl"]
+
+[ext_resource type="Script" uid="uid://dd384q6rj8jrm" path="res://scenes/main.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://bur2vfc7xdxyv" path="res://credits/menu.png" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://q8ydsbd2h1d1" path="res://credits/send1.png" id="3_sugp2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sgp6g"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="FontVariation" id="FontVariation_sugp2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o5qli"]
+bg_color = Color(0.95686275, 0.9607843, 0.96862745, 1)
+border_color = Color(0.8156863, 0.84313726, 0.87058824, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sugp2"]
+bg_color = Color(0.95686275, 0.9607843, 0.96862745, 1)
+border_color = Color(0.8156863, 0.84313726, 0.87058824, 1)
+corner_radius_top_left = 55
+corner_radius_top_right = 44
+corner_radius_bottom_right = 57
+corner_radius_bottom_left = 68
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyhfs"]
+bg_color = Color(0.2765553, 0.69468874, 0.27497846, 1)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbgi4"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Control" type="Control" unique_id=1000051698]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0wfyh")
+
+[node name="Panel" type="Panel" parent="." unique_id=1938064441]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sgp6g")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=56656301]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/VBoxContainer" unique_id=53877739]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.95
+theme_override_constants/margin_top = 58
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer/MarginContainer" unique_id=1398420362]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_constants/separation = 182
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/VBoxContainer/MarginContainer/HBoxContainer" unique_id=571645417]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer/MarginContainer/HBoxContainer/MarginContainer" unique_id=954361982]
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 2
+flat = true
+
+[node name="TextureRect" type="TextureRect" parent="Panel/VBoxContainer/MarginContainer/HBoxContainer/MarginContainer/Button" unique_id=1258442202]
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 124.0
+texture = ExtResource("1_o5qli")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/MarginContainer/HBoxContainer" unique_id=576647817]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("FontVariation_sugp2")
+theme_override_font_sizes/font_size = 90
+text = "My Tasks"
+
+[node name="MarginContainer2" type="MarginContainer" parent="Panel/VBoxContainer" unique_id=218433985]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_top = 35
+
+[node name="MarginContainer3" type="MarginContainer" parent="Panel/VBoxContainer" unique_id=1135989784]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.95
+theme_override_constants/margin_left = 40
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/MarginContainer3" unique_id=1949664815]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.33847287, 0.3384729, 0.33847287, 1)
+theme_override_font_sizes/font_size = 35
+text = "DATE"
+
+[node name="MarginContainer4" type="MarginContainer" parent="Panel/VBoxContainer" unique_id=187261204]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 20.0
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 30
+
+[node name="Panel" type="Panel" parent="Panel/VBoxContainer/MarginContainer4" unique_id=1963968594]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_o5qli")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer/MarginContainer4/Panel" unique_id=1433951304]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 21.0
+offset_top = 10.0
+offset_right = -34.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/VBoxContainer/MarginContainer4/Panel/ScrollContainer" unique_id=390099843]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 125
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/MarginContainer4/Panel" unique_id=1941171086]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -438.5
+offset_top = -261.0
+offset_right = 438.5
+offset_bottom = -204.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6039216, 0.627451, 0.6509804, 1)
+theme_override_font_sizes/font_size = 41
+text = "No tasks for today — type below to add one!"
+
+[node name="MarginContainer5" type="MarginContainer" parent="Panel/VBoxContainer" unique_id=1706767051]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.75
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="Panel" type="Panel" parent="Panel/VBoxContainer/MarginContainer5" unique_id=1040270751]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o5qli")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer/MarginContainer5/Panel" unique_id=262060824]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer" unique_id=1950882687]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 7.53
+theme_override_constants/margin_left = 25
+
+[node name="LineEdit" type="LineEdit" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer/MarginContainer" unique_id=1690814933]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.5568628, 0.5568628, 0.5764706, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_sugp2")
+placeholder_text = "Add a new task..."
+
+[node name="Control" type="Control" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer" unique_id=1421179989]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer/Control" unique_id=1845768822]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jyhfs")
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer/Control" unique_id=979557194]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_tbgi4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tbgi4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tbgi4")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer/Control/Button" unique_id=1363616436]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -23.39
+offset_top = -27.0
+offset_right = 30.61
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_sugp2")
+expand_mode = 1
+
+[connection signal="pressed" from="Panel/VBoxContainer/MarginContainer5/Panel/HBoxContainer/Control/Button" to="." method="_on_button_pressed"]
