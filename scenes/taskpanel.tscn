@@ -35,42 +35,39 @@ corner_radius_bottom_left = 999
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nt6wu"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
-[node name="Taskpanel" type="Control" unique_id=1091611757]
-layout_mode = 3
-anchors_preset = 15
+[node name="RootMarginContainer" type="MarginContainer" unique_id=1807937520]
+anchors_preset = 14
+anchor_top = 0.5
 anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_bottom = 0.5
+offset_top = -53.5
+offset_bottom = 53.5
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
 script = ExtResource("1_08scw")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1749825413]
 custom_minimum_size = Vector2(50, 0)
-layout_mode = 1
-anchors_preset = 10
-anchor_right = 1.0
-offset_bottom = 50.0
-grow_horizontal = 2
+layout_mode = 2
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 7
 theme_override_constants/margin_right = 40
 
-[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1360076695]
+[node name="Panel" type="PanelContainer" parent="MarginContainer" unique_id=163303037]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_g3m73")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel" unique_id=883105542]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
 theme_override_constants/separation = 32
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel/HBoxContainer" unique_id=590629924]
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 theme_override_constants/margin_left = 26
 
 [node name="Control" type="Control" parent="MarginContainer/Panel/HBoxContainer/MarginContainer" unique_id=1774721244]
@@ -146,6 +143,7 @@ scroll_active = false
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/Panel/HBoxContainer" unique_id=426047418]
 layout_mode = 2
 size_flags_horizontal = 10
+size_flags_vertical = 4
 theme_override_constants/margin_right = 27
 
 [node name="DelButton" type="Button" parent="MarginContainer/Panel/HBoxContainer/MarginContainer2" unique_id=293312862]

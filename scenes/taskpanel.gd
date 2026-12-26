@@ -3,7 +3,7 @@ extends Control
 @onready var panel = $MarginContainer/Panel/HBoxContainer/MarginContainer/Control/Panel
 @onready var panel2 = $MarginContainer/Panel/HBoxContainer/MarginContainer/Control/Panel2
 @onready var checkmark = $MarginContainer/Panel/HBoxContainer/MarginContainer/Control/Button/TextureRect
-@onready var title_label: RichTextLabel = $MarginContainer/Panel/HBoxContainer/MarginContainer3/RichTextLabel
+@onready var title_label: RichTextLabel =$MarginContainer/Panel/HBoxContainer/MarginContainer3/RichTextLabel
 
 
 var raw_text: String = ""
